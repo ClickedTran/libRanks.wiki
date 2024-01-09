@@ -11,8 +11,10 @@ namespace YourFile;
 use ClickedTran\libRanks\libRanks;
 // Paths of other plugins
 ```
-
 ## Step 3:
+Remember add `public $rankProvider` to avoid making errors and you will need it 😉
+
+## Step 4:
 After performing step 2, add the following code to the `onEnable() : void` section of `Main.php`
 **WARNING** The code below is _**required**_ for your plugin to be able to use `libRanks`
 ```php
@@ -24,10 +26,10 @@ Example:
 ...function onEnable() : void
 {
    libRanks::init();
-   libRanks::getProvider($this->getConfig()->get("rank"));
+   $this->rankProvider = libRanks::getProvider($this->getConfig()->get("rank"));
    // Everything in here
 }
 ```
 
-## Step 4
+## Step 5:
 If you have completed the **REQUIRED** steps above, you should be able to use the `libRanks` virion. Steps like `give rank`, `remove rank`, ... I have put in <a href="https://github.com/ClickedTran/libRanks/blob/Master/README.md">README.md</a>, please see for clarity or you can continue watching in the wiki!
