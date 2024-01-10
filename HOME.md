@@ -18,7 +18,7 @@
 </div>
 - libRanks was created for <b>developers</b> to make <b>rank store</b> plugins (same <a href="https://poggit.pmmp.io/p/RankShopGUI"><b>RankShopGUI<b></a>) for their servers,
 <br>
-- I have mentioned how to use it <a href="https://github.com/ClickedTran/libRanks/wiki/How-to-install"><i><b>in here</b></i></a>, if you have <code>any questions</code> please contact my <code>discord</code> or <code>facebook</code> for help , or you can create an <code>issue</code> <a href="https://github.com/ClickedTran/libRanks/issues/new"><i><b>in here</b></i></a>
+- I have mentioned how to use it <a href="https://github.com/ClickedTran/libRanks/wiki/How-to-install%3F"><i><b>in here</b></i></a>, if you have <code>any questions</code> please contact my <code>discord</code> or <code>facebook</code> for help , or you can create an <code>issue</code> <a href="https://github.com/ClickedTran/libRanks/issues/new"><i><b>in here</b></i></a>
 
 ***
 
