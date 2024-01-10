@@ -1,5 +1,5 @@
 ## Step 1:
-Make sure you have _**installed**_ `libRanks` into the `virions` directory
+Make sure you have _**installed**_ `libRanks` into the  directory `virions`
 
 ## Step 2:
 Add the path `use ClickedTran\libRanks\libRanks` to your `Main.php` file
