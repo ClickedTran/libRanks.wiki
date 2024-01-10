@@ -1,20 +1,45 @@
-## Preamble
-You may be wondering what this lib is for, what benefits it has for your server, ..., 
-So welcome to libRanks's wiki, where answers/examples on how to use the code of libRanks
-
-## What is libRanks?
-Like <a href="https://github.com/DaPigGuy/libPiggyEconomy">libPiggyEconomy</a>, libRanks is also a virion that supports many types of plugins, but instead of **currency**, libRanks supports different **rank** plugins, currently there are `PurePerms` and `RankSystem` , but not stopping at the above two plugins, I (the owner) commit that if there is a new ranking plugin is **released** then libRanks will **support** that plugin.
-
-## How to use libRanks?
-I mentioned it here, you can go to see the details
-
-## Wiki creation time
-Wiki was created at **7:17 p.m. on January 9, 2024**
-
-## Contact
-If you have any questions, please contact me through:
+<div align="center">
+<h2>HELLO USER</h2>
+</div>
+- You may be wondering what this virion is for, what benefits it has for your server, ...
 <br>
-<div align="left">
-<a href="https://www.facebook.com/clicked.tran.01"><img src="https://i.ibb.co/JqVvkhk/facebook.png" width="40px" height="auto" align="center"></a><p>Facebook</p>
-<a href="https://discord.com/invite/9XbBgyen"><img src="https://i.ibb.co/rm13YL6/discord.png" alt="discord" border="0" width="50px" height="auto"></a><br><p>Discord</p>
+- So welcome to libRanks's wiki, where answers/examples on how to use the code of libRanks
+
+***
+<div align="center">
+<h2>What is libRanks</h2>
+</div>
+- Like <a href="https://github.com/DaPigGuy/libPiggyEconomy">libPiggyEconomy</a>, libRanks is also a virion that supports many types of plugins, but instead of <b>currency</b>, libRanks supports different <b>rank</b> plugins, currently there are <code>PurePerms</code> and <code>RankSystem</code>, but not stopping at the above two plugins, I (the owner) commit that if there is a new ranking plugin is <b>released</b> then libRanks will <b>support</b> that plugin.
+
+***
+
+<div align="center">
+<h2>How to use libRanks?</h2>
+</div>
+- libRanks was created for <b>developers</b> to make <b>rank store</b> plugins (same <a href="https://poggit.pmmp.io/p/RankShopGUI"><b>RankShopGUI<b></a>) for their servers,
+<br>
+- I have mentioned how to use it <a href="https://github.com/ClickedTran/libRanks/wiki/How-to-install"><i><b>in here</b></i></a>, if you have <code>any questions</code> please contact my <code>discord</code> or <code>facebook</code> for help , or you can create an <code>issue</code> <a href="https://github.com/ClickedTran/libRanks/issues/new"><i><b>in here</b></i></a>
+
+***
+
+<div align="center">
+<h2>Wiki creation time</h2>
+- Wiki was created at `7:17 p.m` on **January 9, 2024**
+</div>
+
+***
+
+<div align="center">
+<table width="30px" height="auto">
+<tr>
+<td>FACEBOOK</td>
+<td>DISCORD</td>
+</tr>
+<tr>
+<td><a href="https://www.facebook.com/clicked.tran.01"><img src="https://i.ibb.co/JqVvkhk/facebook.png" width="40px" height="auto" align="center"></a></td>
+<td><a href="https://discord.com/invite/9XbBgyen"><img src="https://i.ibb.co/rm13YL6/discord.png" alt="discord" border="0" width="50px" height="auto"></a></td>
+</tr>
+</table>
+
+***
 </div>
