@@ -24,7 +24,7 @@
 
 <div align="center">
 <h2>Wiki creation time</h2>
-- Wiki was created at `7:17 p.m` on **January 9, 2024**
+- Wiki was created at <code>7:17 p.m</code> on <b>January 9, 2024</b>
 </div>
 
 ***
