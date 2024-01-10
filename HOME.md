@@ -7,7 +7,7 @@
 
 ***
 <div align="center">
-<h2>What is libRanks</h2>
+<h2>What is libRanks?</h2>
 </div>
 - Like <a href="https://github.com/DaPigGuy/libPiggyEconomy">libPiggyEconomy</a>, libRanks is also a virion that supports many types of plugins, but instead of <b>currency</b>, libRanks supports different <b>rank</b> plugins, currently there are <code>PurePerms</code> and <code>RankSystem</code>, but not stopping at the above two plugins, I (the owner) commit that if there is a new ranking plugin is <b>released</b> then libRanks will <b>support</b> that plugin.
 
