@@ -21,6 +21,18 @@
 - I have mentioned how to use it <a href="https://github.com/ClickedTran/libRanks/wiki/How-to-install%3F"><i><b>in here</b></i></a>, if you have <code>any questions</code> please contact my <code>discord</code> or <code>facebook</code> for help , or you can create an <code>issue</code> <a href="https://github.com/ClickedTran/libRanks/issues/new"><i><b>in here</b></i></a>
 
 ***
+<div align="center">
+<h2>Are there plugins that already use libRanks?</h2>
+</div>
+<br>
+- Because libRanks only appeared in <code>PocketMine-MP 5.0.0</code>, there are not many plugins using it yet, so currently there is only 1 plugin, <b>RankShopGUI</b>
+<br>
+- You can watch the video right below 👇
+<br>
+
+[<img src="https://img.youtube.com/vi/bYLQmA3roGI&t=87s/default.jpg">](https://m.youtube.com/watch?v=bYLQmA3roGI&t=87s)
+
+***
 
 <div align="center">
 <h2>CONTACT</h2>
