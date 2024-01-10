@@ -1,4 +1,4 @@
-It's very simple, you just need to compose the code correctly
+Like the function name, it is created to give the **rank assigned** to the player
 ```php
 Example:
 if($this->rankProvider->getRank($player) != "Admin")){
