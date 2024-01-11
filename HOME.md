@@ -35,8 +35,8 @@
 <h2>CONTACT</h2>
 <table width="30px" height="auto">
 <tr>
-<td>FACEBOOK</td>
-<td>DISCORD</td>
+<td><b>FACEBOOK</b></td>
+<td><b>DISCORD</b></td>
 </tr>
 <tr>
 <td>
