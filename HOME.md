@@ -27,7 +27,7 @@
 <br>
 - Because libRanks only appeared in <code>PocketMine-MP 5.0.0</code>, there are not many plugins using it yet, so currently there is only 1 plugin, <b>RankShopGUI</b>
 <br>
-- You can watch the video <a href="https://m.youtube.com/watch?v=bYLQmA3roGI&t=87s"><b><i>in here</b></i></a>
+- You can watch the video <a href="https://m.youtube.com/watch?v=bYLQmA3roGI&t=87s" target="_blank"><b><i>in here</b></i></a>
 
 ***
 
